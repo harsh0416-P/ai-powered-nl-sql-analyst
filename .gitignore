@@ -1,0 +1,40 @@
+# Python environments
+.venv*/
+venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+.streamlit/secrets.toml
+
+# Databases and datasets
+*.db
+*.sqlite
+*.sqlite3
+*.duckdb
+*.csv
+
+# Generated files
+**/outputs/
+**/uploads/
+**/logs/
+**/chroma_db/
+*.log
+
+# IDE
+.vscode/
+.idea/
+.ipynb_checkpoints/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# SQL audit logs
+sql_audit.jsonl
